@@ -106,6 +106,7 @@ function OctoPawn_ScoreTooltip(tooltip, overrideWeights, baseTotals, caps)
                                     if (isThorns and entry.stat ~= "THORNS") or (isMeleeBonus and entry.stat ~= "MAGIC MELEE DMG") then skip = true  -- ligne de dégâts renvoyés : ne compte que pour THORNS (pas comme dégâts de sorts)
                                     elseif isRegenPct and entry.stat ~= "CASTING REGEN" and entry.stat ~= "COMBAT HEALTH REG" then skip = true
                                     elseif isPer5 and (entry.stat == "HEALTH" or entry.stat == "MANA") then skip = true
+                                    elseif entry.stat == "CRIT" and string.find(upper, "SPELL") and not string.find(upper, "SPELLS AND ATTACKS") then skip = true
                                     elseif entry.stat == "HIT" and isChanceOnHit then skip = true
                                     elseif entry.stat == "HIT" and string.find(upper, "SPELL") and not string.find(upper, "SPELLS AND ATTACKS") then skip = true
                                     elseif isChanceOnHit and (entry.stat == "HIT" or entry.stat == "CRIT"
