@@ -85,6 +85,7 @@ OctoPawn_StatPatterns = {
     { pattern = "INCREASE TO HIT",                         stat = "HIT" },
     { pattern = "TO HIT BY",                               stat = "HIT" },
     { pattern = "CRITICAL STRIKE WITH SPELLS",             stat = "SPELL CRIT" },
+    { pattern = "CRITICAL STRIKE WITH ALL SPELLS",         stat = "SPELL CRIT" },
     { pattern = "CRITICAL STRIKE WITH HOLY",               stat = "HOLY CRIT" },
     { pattern = "CRITICAL STRIKE WITH RANGED",             stat = "RANGED CRIT" },
     { pattern = "RANGED CRITICAL",                         stat = "RANGED CRIT" },
